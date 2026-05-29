@@ -27,3 +27,5 @@ def root():
 @app.get("/healthz")
 def health():
     return {"status": "ok"}
+
+# TODO: add input validation for post creation
